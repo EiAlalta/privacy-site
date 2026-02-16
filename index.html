@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bub.BLE — Privacy Policy</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 24px 16px;
+            background: #fafafa;
+            color: #222;
+            line-height: 1.6;
+        }
+        h1 { font-size: 1.6em; border-bottom: 2px solid #6C63FF; padding-bottom: 8px; }
+        h2 { font-size: 1.2em; margin-top: 1.6em; color: #333; }
+        table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.95em; }
+        th, td { text-align: left; padding: 8px 10px; border: 1px solid #ddd; }
+        th { background: #f0f0f0; }
+        ul { padding-left: 20px; }
+        .meta { color: #666; font-size: 0.9em; }
+        a { color: #6C63FF; }
+    </style>
+</head>
+<body>
+
+<h1>Privacy Policy for Bub.BLE</h1>
+<p class="meta"><strong>Effective Date:</strong> February 14, 2026<br>
+<strong>Developer:</strong> Pomek Oy<br>
+<strong>Contact:</strong> tiremes@gmail.com</p>
+
+<h2>Overview</h2>
+<p>Bub.BLE is a local proximity chat application that uses Bluetooth Low Energy (BLE) to connect nearby users. We are committed to protecting your privacy. This policy explains what data the app handles and how.</p>
+
+<h2>Data Collection</h2>
+<p><strong>Bub.BLE does not collect, store, or transmit any personal data to external servers.</strong></p>
+<p>There is no backend, no cloud service, no analytics, and no user accounts.</p>
+
+<h3>What the app uses locally</h3>
+<table>
+    <tr><th>Data</th><th>Purpose</th><th>Storage</th></tr>
+    <tr><td><strong>Nickname</strong></td><td>Displayed to nearby users during a session</td><td>In-memory only, not persisted between sessions</td></tr>
+    <tr><td><strong>Device identifier</strong></td><td>Random ID generated each session for BLE peer discovery</td><td>In-memory only, regenerated on restart</td></tr>
+    <tr><td><strong>Messages</strong></td><td>Text and emote messages exchanged with nearby users via BLE</td><td>In-memory only, lost when app closes</td></tr>
+    <tr><td><strong>Blocked user IDs</strong></td><td>IDs of users you choose to block</td><td>Local device storage (SharedPreferences), never transmitted</td></tr>
+</table>
+
+<h3>What the app does NOT collect</h3>
+<ul>
+    <li>Real names, email addresses, or phone numbers</li>
+    <li>Location data (GPS coordinates are never accessed)</li>
+    <li>Photos, contacts, or files</li>
+    <li>Usage analytics or crash reports</li>
+    <li>Advertising identifiers</li>
+</ul>
+
+<h2>Bluetooth &amp; Permissions</h2>
+<p>The app requires Bluetooth permissions to discover and communicate with nearby devices. BLE communication is direct (device-to-device) with no intermediary server. Messages are only visible to devices within BLE range (typically 10–30 meters).</p>
+<p>On Android 12+, the app requests <code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code>, and <code>BLUETOOTH_ADVERTISE</code> permissions. The <code>neverForLocation</code> flag is set for scanning, meaning Bluetooth is not used for location purposes.</p>
+
+<h2>Data Sharing</h2>
+<p>Bub.BLE does not share any data with third parties. There are no ads, no analytics SDKs, and no network requests to external services.</p>
+<p>The only case where data leaves the device is if you manually choose to <strong>report</strong> a message, which uses Android's share intent to let you send the report text via your own email or messaging app. This action is entirely user-initiated.</p>
+
+<h2>Children's Privacy</h2>
+<p>Bub.BLE does not knowingly collect personal information from children. The app contains built-in safety features including text filtering, rate limiting, and the ability to block users.</p>
+
+<h2>Data Retention</h2>
+<p>All session data (messages, nicknames, device IDs) exists only in memory and is automatically deleted when the app is closed or restarted. Blocked user IDs are stored locally on the device and can be cleared by the user.</p>
+
+<h2>Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. Changes will be posted in the app's store listing and in this document.</p>
+
+<h2>Contact</h2>
+<p><strong>Pomek Oy</strong><br>
+Email: <a href="mailto:tiremes@gmail.com">tiremes@gmail.com</a></p>
+
+</body>
+</html>
